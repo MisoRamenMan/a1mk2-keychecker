@@ -9,9 +9,7 @@ Panasonic FS-A1MK2 向けの、キーボードとジョイパッドの入力チ�
 
 FS-A1MK2 の実機で動作を確認しています。
 
-![FS-A1MK2 KEYチェッカーの画面](docs/screenshot.png)
-
-（画像はテスト用エミュレータの画面です。文字の形は実機と少し違います）
+![実機の FS-A1MK2 で動かした FS-A1MK2 KEYチェッカー v1.0](docs/screenshot.png)
 
 ## 対応機種
 

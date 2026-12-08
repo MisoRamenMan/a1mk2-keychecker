@@ -7,9 +7,7 @@ Version 1.0 — download the disk image from [Releases](https://github.com/MisoR
 A keyboard and joypad input checker for the Panasonic FS-A1MK2 (MSX2).
 Based on [HB-F1XV Key Checker](https://github.com/MisoRamenMan/hbf1xv-keychecker) v1.0. Verified on a real FS-A1MK2.
 
-![FS-A1MK2 Key Checker screen](docs/screenshot.png)
-
-(This image comes from the test emulator. The font looks slightly different on a real machine.)
+![FS-A1MK2 Key Checker v1.0 on a real FS-A1MK2](docs/screenshot.png)
 
 ## Supported models
 
